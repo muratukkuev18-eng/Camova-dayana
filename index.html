@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Камова Даяна Ильясовна — лучшая!</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff8fb;
+  color: #543448;
+  font-family: Georgia, serif;
+}
+nav {
+  background: white;
+  padding: 18px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  color: #98496d;
+  text-decoration: none;
+  margin: 9px;
+}
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg,#f8d9e7,#fff0f5,#efd0e0);
+}
+h1 {
+  font-size: clamp(40px,8vw,75px);
+  color: #98496d;
+}
+h2 {
+  text-align: center;
+  color: #98496d;
+  font-size: 32px;
+}
+.hero p {
+  font-size: 20px;
+  line-height: 1.7;
+}
+button {
+  background: #a94e78;
+  color: white;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px 20px;
+}
+.card {
+  background: white;
+  border: 1px solid #efd4e0;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 15px 0;
+  line-height: 1.8;
+  box-shadow: 0 5px 20px #00000008;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 15px;
+}
+.icon { font-size: 40px; }
+.quote {
+  text-align: center;
+  color: #98496d;
+  font-size: 21px;
+  font-style: italic;
+}
+.letter {
+  background: white;
+  border: 2px solid #efd0df;
+  border-radius: 15px;
+  padding: 30px;
+  line-height: 2;
+}
+footer {
+  text-align: center;
+  padding: 45px 20px;
+  background: #f5dce7;
+  color: #844562;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Главная</a>
+<a href="#about">О Вас</a>
+<a href="#compliments">Комплименты</a>
+<a href="#awards">Награды</a>
+<a href="#letter">Письмо</a>
+</nav>
+
+<header class="hero" id="home">
+<div style="font-size:45px">🌷🌸🌷</div>
+<p>САЙТ БЛАГОДАРНОСТИ</p>
+<h1>Камова<br>Даяна Ильясовна</h1>
+<p>Самая лучшая учительница русского языка<br>
+и литературы и лучшая классная руководительница!</p>
+<p style="font-size:45px">💗</p>
+<button onclick="document.getElementById('letter').scrollIntoView()">
+Прочитать благодарность
+</button>
+</header>
+
+<section id="about">
+<h2>Наша любимая учительница 🌸</h2>
+<div class="card">
+<div class="icon">📚</div>
+<h3>Учитель русского языка и литературы</h3>
+Вы помогаете открывать удивительный мир слов,
+книг, произведений и знаний!
+</div>
+<div class="card">
+<div class="icon">💗</div>
+<h3>Самая лучшая классная руководительница</h3>
+Спасибо за поддержку, заботу, мудрость
+и внимание к ученикам!
+</div>
+</section>
+
+<section id="compliments">
+<h2>Комплименты от всего сердца 💕</h2>
+<div class="grid">
+<div class="card">🌷 Вы невероятно добрая!</div>
+<div class="card">👑 Вы настоящий профессионал!</div>
+<div class="card">✨ Вы очень мудрая!</div>
+<div class="card">💗 У Вас огромное сердце!</div>
+<div class="card">📖 Вы вдохновляете учиться!</div>
+<div class="card">🌸 Вы прекрасный классный руководитель!</div>
+<div class="card">🏆 Вы достойны самых высоких наград!</div>
+<div class="card">🦋 Вы делаете школьную жизнь ярче!</div>
+</div>
+<p class="quote">«Вы не просто учитель, Вы человек,
+которого хочется благодарить снова и снова!»</p>
+</section>
+
+<section id="awards">
+<h2>Ваши заслуженные награды 🏆</h2>
+<div class="card" style="text-align:center">
+<div class="icon">🥇</div>
+<h3>Лучшая учительница русского языка и литературы</h3>
+</div>
+<div class="card" style="text-align:center">
+<div class="icon">👑</div>
+<h3>Лучшая классная руководительница</h3>
+</div>
+<div class="card" style="text-align:center">
+<div class="icon">💐</div>
+<h3>Самый добрый и замечательный педагог</h3>
+</div>
+</section>
+
+<section id="letter">
+<h2>Письмо благодарности 💌</h2>
+<div class="letter">
+<h3 style="text-align:center;color:#98496d">
+Дорогая Даяна Ильясовна!
+</h3>
+<p>Спасибо Вам за Ваш труд, терпение, заботу
+и невероятную преданность своему делу!</p>
+<p>Вы не просто учите нас русскому языку
+и литературе. Вы помогаете нам узнавать
+новое, думать, развиваться и становиться лучше.</p>
+<p>Вы замечательная, мудрая, добрая,
+красивая душой и талантливая учительница.</p>
+<p>Быть классным руководителем — это большой труд.
+И мы хотим, чтобы Вы знали:
+Ваша работа очень ценна!</p>
+<p>Пусть в Вашей жизни будет много счастья,
+улыбок, радости, приятных моментов
+и благодарных учеников!</p>
+<p>Пусть все Ваши мечты сбываются,
+а каждый день приносит только хорошее!</p>
+<h2>Вы самая лучшая! ❤️</h2>
+<p style="text-align:right">С благодарностью, Ваши ученики 🌷</p>
+</div>
+</section>
+
+<footer>
+<h2>Спасибо Вам! 💗</h2>
+<p>Камова Даяна Ильясовна</p>
+<p>Самая лучшая учительница и классная руководительница!</p>
+<p>🌷 Создано с любовью и благодарностью 🌷</p>
+</footer>
+
+</body>
+</html>
